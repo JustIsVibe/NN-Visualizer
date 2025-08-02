@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #121212;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #bbb;
+}
+
+#input-controls {
+  margin-bottom: 20px;
+  width: 400px;
+}
+
+#inputs {
+  display: flex;
+  gap: 15px;
+}
+
+.input-slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input[type=range] {
+  width: 100px;
+}
+
+#network {
+  margin-top: 20px;
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  width: 100%;
+  max-width: 900px;
+}
+
+.layer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.layer h3 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.neuron {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #ccc;
+  cursor: default;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+.neuron.active {
+  box-shadow: 0 0 15px 5px yellow;
+}
+
+#log {
+  width: 90%;
+  max-width: 900px;
+  min-height: 150px;
+  background: #222;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: monospace;
+  white-space: pre-wrap;
+  overflow-y: auto;
+  margin-top: 20px;
+  color: #ccc;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

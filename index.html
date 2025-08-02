@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Neural Network Visualization with Explanations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Neural Network Visualization</h1>
+<p style="max-width: 600px; text-align: center;">
+  This simple web app demonstrates how a feedforward neural network processes inputs through layers.
+  You can set input values, run the network, and see step-by-step how activations are calculated and propagated.
+</p>
+
+<div id="input-controls">
+  <h3>Input Layer</h3>
+  <div id="inputs">
+    <!-- Input sliders -->
+  </div>
+</div>
+
+<button id="runBtn">Run Neural Network</button>
+
+<div id="network">
+  <!-- Network layers -->
+</div>
+
+<div id="log" aria-live="polite" role="log">
+  <!-- Detailed logs with explanations -->
+</div>
+
+<script src="network.js"></script>
+
+</body>
+</html>
